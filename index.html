@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>寻羽 · v3.0.0-alpha.1 · Lory Loft 雨林栈道</title>
+  <meta name="description" content="在新加坡雨林栈道上寻找三种鹦鹉，试用三套长焦器材。请使用支持 WebGPU 的桌面浏览器。">
+  <meta name="version" content="3.0.0-alpha.1">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-DDg7ez6P.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dr6lDSZ6.css">
+</head>
+<body>
+  <canvas id="view" aria-label="雨林栈道三维漫步" tabindex="0"></canvas>
+  <header><div class="identity"><svg viewBox="0 0 36 36" aria-hidden="true"><g stroke="currentColor" stroke-width="2.6" fill="none"><circle cx="18" cy="18" r="15"/><path d="M14 4L23 12L30 12 M28 7L26 19L30 25 M33 19L22 24L19 32 M22 32L13 24L6 24 M8 29L10 17L6 11 M3 17L14 12L17 4"/></g></svg><b>寻羽</b><span>LORY LOFT</span></div><div class="status"><i></i><span id="status">启动中</span></div></header>
+  <aside><svg viewBox="0 0 104 94" aria-label="步道位置"><polyline id="trace" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4"/><circle id="pin" r="5.6" fill="#e2ff9a" stroke="#183426" stroke-width="1.6"/></svg><span id="place"></span></aside><a id="credit" rel="noopener" href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a><div id="cross"></div>
+  <section id="intro">
+    <div class="line"><small>03 &nbsp; / &nbsp; SINGAPORE</small><span id="mode">吊桥入口</span></div>
+    <h1>雨林环线</h1>
+    <div id="description">吊桥左侧的木柱上，停着一只彩虹吸蜜鹦鹉。</div>
+    <div id="cameras" aria-label="选择摄影器材">
+      <button data-camera="0" aria-pressed="true"><kbd>1</kbd>佳能</button>
+      <button data-camera="1" aria-pressed="false"><kbd>2</kbd>尼康</button>
+      <button data-camera="2" aria-pressed="false"><kbd>3</kbd>索尼</button>
+    </div>
+    <div id="how"><kbd>F</kbd> 追踪鸟眼　<kbd>右键</kbd> 取景　<kbd>滚轮</kbd> 变焦</div>
+    <button id="enter" disabled>载入林地…</button>
+  </section>
+  <nav id="angles" aria-label="预设视角"><button aria-pressed="true"><kbd>⇧1</kbd>吊桥</button><button aria-pressed="false"><kbd>⇧2</kbd>雨亭</button><button aria-pressed="false"><kbd>⇧3</kbd>弯道</button><button aria-pressed="false"><kbd>⇧4</kbd>观景台</button><button aria-pressed="false"><kbd>⇧5</kbd>东花园</button><button aria-pressed="false"><kbd>⇧6</kbd>东岭</button><button aria-pressed="false"><kbd>⇧7</kbd>北廊</button><button aria-pressed="false"><kbd>⇧8</kbd>竹径</button><button aria-pressed="false"><kbd>⇧9</kbd>归林坡</button></nav>
+  <div id="notice" role="status"></div>
+  <div id="kit"><div><strong></strong><span></span></div><b></b><button id="examine"><kbd>E</kbd> <span id="inspect">检视</span></button></div>
+  <div id="finder">
+    <div class="finder-top"><b>M</b><span id="drive"></span><span id="subject"></span><span id="finder-camera"></span></div>
+    <div id="marks"><i></i></div>
+    <div class="finder-base"><b>1/2000</b><b id="stop"></b><span class="meter">−3 ·· 2 ·· 1 ·· <em>0</em> ·· 1 ·· 2 ·· +3</span><span>ISO AUTO</span><b id="zoom"></b></div>
+  </div>
+  <footer><span><kbd>WASD</kbd> 移动</span><span id="look"><kbd>鼠标</kbd> 转向</span><span><kbd>Shift</kbd> 快走</span><span><kbd>C</kbd> 下蹲</span><span><kbd>R</kbd> 复位</span><span><kbd>Esc</kbd> 暂停</span></footer>
+</body></html>
