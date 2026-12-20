@@ -1,0 +1,11 @@
+地图数据 © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+Open Database License 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+
+河口湖步道见 trail.geojson。游戏路线仅供游玩。
+城镇轮廓、道路、铁轨与湖岸见 ../assets/district-C5Byr0ig.osmgeo，使用 gzip 压缩的 JSON。
+原点东经 138.76604、北纬 35.51275，向东、向南的坐标以分米为单位。
+建筑和道路数组首项分别为高度和宽度，单位为米。
+
+国土地理院「地理院タイル（標高タイル）」を加工して作成
+https://maps.gsi.go.jp/development/index.html
