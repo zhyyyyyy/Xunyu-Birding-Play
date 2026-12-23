@@ -4,9 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <script>document.documentElement.classList.toggle('lobby',!['lory','currumbin','fuji'].includes(new URLSearchParams(location.search).get('map')))</script>
   <style>html.lobby #game,html.lobby #loading:not(.failed),html:not(.lobby) #home{display:none}</style>
-  <title>寻羽 · v4.0.0-alpha.12.1</title>
+  <title>寻羽 · v4.0.0-alpha.12.2</title>
   <meta name="description" content="漫步河口湖拍摄富士山，或到新加坡和澳大利亚观察鹦鹉，试用九支镜头。请使用支持 WebGPU 的桌面浏览器。">
-  <meta name="version" content="4.0.0-alpha.12.1">
+  <meta name="version" content="4.0.0-alpha.12.2">
   <link rel="icon" href="data:,">
   
   <link rel="modulepreload" crossorigin href="./assets/preferences-CQo5hXx2.js">
@@ -89,7 +89,7 @@
   </div>
   <div class="stamp">
     <div class="lockup"><svg viewBox="0 0 36 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="18" cy="18" r="15"/><path d="M14 4L23 12L30 12 M28 7L26 19L30 25 M33 19L22 24L19 32 M22 32L13 24L6 24 M8 29L10 17L6 11 M3 17L14 12L17 4"/></svg>XUNYU BIRDING</div>
-    <span class="build">v4.0.0-alpha.12.1</span>
+    <span class="build">v4.0.0-alpha.12.2</span>
   </div>
   <div class="logotype">
     <div class="region">LORY LOFT</div>
@@ -158,7 +158,7 @@
     <div class="lobby-hero"><h1>寻羽</h1><div id="postcard"></div></div>
     <div class="lobby-line"><h2>选择地图</h2><span></span><b>01 — 03</b></div>
     <div id="destinations"></div>
-    <div class="lobby-foot"><span>使用键鼠游玩　·　建议使用支持 WebGPU 的桌面浏览器</span><span>v4.0.0-alpha.12.1</span></div>
+    <div class="lobby-foot"><span>使用键鼠游玩　·　建议使用支持 WebGPU 的桌面浏览器</span><span>v4.0.0-alpha.12.2</span></div>
   </main>
   <dialog id="preferences" aria-labelledby="pref-title">
     <div class="pref-head"><h2 id="pref-title">操作设置</h2><button id="pref-close" aria-label="关闭操作设置">×</button></div>
@@ -312,7 +312,7 @@
   </dialog>
 <script>// xunyu-network: this block runs before any dependency has to cross the network.
 ;(() => {
-  const {path,size}=document.documentElement.classList.contains('lobby')?{"path":"./assets/index-IgTdI7b9.js","size":2}:{"path":"./assets/game-Cc6SHioq.js","size":1428}
+  const {path,size}=document.documentElement.classList.contains('lobby')?{"path":"./assets/index-IgTdI7b9.js","size":2}:{"path":"./assets/game-C6O36TeK.js","size":1431}
   const label=document.getElementById('step')
   const panel=document.getElementById('loading')
   let failures=0,attempts=0,settled=false
