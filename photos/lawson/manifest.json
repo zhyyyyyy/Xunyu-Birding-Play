@@ -1,0 +1,61 @@
+{
+  "generated": "2026-12-24",
+  "note": "Composed photographic print textures for Lawson. Derived from Wikimedia Commons photographs (CC0 / CC BY / CC BY-SA); see CREDITS.md for authors, licence links and modification notes. Rebuild pipeline is offline (Pillow, Yu Gothic Bold, Georgia); scripts are not shipped in the public build.",
+  "trademark": "Lawson, MACHI cafe, Karaage-kun and the Lawson logo are trademarks of Lawson, Inc. Fan-made non-commercial prototype; no endorsement implied.",
+  "prints": [
+    {
+      "file": "poster-karaage.jpg", "width": 1280, "height": 1869, "use": "window poster at x=0 (1.00 x 1.46 m)",
+      "sources": [{"title": "Japanese Karaage.jpg", "author": "ノボホショコロトソ", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Japanese_Karaage.jpg"}]
+    },
+    {
+      "file": "poster-onigiri.jpg", "width": 1280, "height": 1575, "use": "window poster at x=-6.0 (0.78 x 0.96 m)",
+      "sources": [{"title": "Japanese rice balls (onigiri).jpg", "author": "tednmiki", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Japanese_rice_balls_(onigiri).jpg"}]
+    },
+    {
+      "file": "poster-coffee.jpg", "width": 1280, "height": 1723, "use": "window poster at x=4.5 (0.78 x 1.05 m)",
+      "sources": [{"title": "17cinnamonkava24.jpg", "author": "Niks Vm", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:17cinnamonkava24.jpg"}]
+    },
+    {
+      "file": "poster-sweets.jpg", "width": 1280, "height": 1713, "use": "window poster at x=6.0 (0.80 x 1.07 m)",
+      "sources": [{"title": "プレミアムロールケーキ.jpg", "author": "Popbeans", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B1%E3%83%BC%E3%82%AD.jpg"}]
+    },
+    {
+      "file": "banner-chicken.jpg", "width": 2560, "height": 324, "use": "entrance banner over automatic doors (4.07 x 0.515 m)",
+      "sources": [{"title": "Karaagekun Red.jpg", "author": "Corpse Reviver", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Karaagekun_Red.jpg"}]
+    },
+    {
+      "file": "banner-rice.jpg", "width": 2560, "height": 375, "use": "left window banner, x=-7.33 (3.96 x 0.58 m)",
+      "sources": [{"title": "Onigiri in Kyoto for sale March 16 2020 01-54PM.jpeg", "author": "Nesnad", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Onigiri_in_Kyoto_for_sale_March_16_2020_01-54PM.jpeg"}]
+    },
+    {
+      "file": "banner-cafe.jpg", "width": 2560, "height": 380, "use": "right window banner, x=6.66 (3.91 x 0.58 m)",
+      "sources": [{"title": "A cup of coffee.jpg", "author": "Arisepeter", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:A_cup_of_coffee.jpg"}]
+    },
+    {
+      "file": "print-magazines.jpg", "width": 2560, "height": 1225, "use": "magazine rack face, 3.10 x 1.48 m (21 real-photo covers, fictional titles)",
+      "sources": [
+        {"cover": "旅 / TRAVEL", "title": "Enoshima tram 2024 08.jpg", "author": "Smiley.toerist", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Enoshima_tram_2024_08.jpg"},
+        {"cover": "カメラ / CAMERA", "title": "1950’s West German Rangefinders", "author": "Bill McMannis", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:1950%E2%80%99s_West_German_Rangefinders_-_Flickr_-_BillMcMannis.jpg"},
+        {"cover": "富士山 / FUJI", "title": "Kawaguchiko, Part I - Kawaguchiko6814.jpg", "author": "lumoplank", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:Kawaguchiko,_Part_I_-_Kawaguchiko6814.jpg"},
+        {"cover": "ラーメン / RAMEN", "title": "Shoyu-ramen of Lawson.jpg", "author": "毒島みるく", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:Shoyu-ramen_of_Lawson.jpg"},
+        {"cover": "鉄道 / RAIL", "title": "0 fuji.JPG", "author": "Shellparakeet", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:0_fuji.JPG", "note": "via Tokyo Platform public/station/train.webp"},
+        {"cover": "自然 / NATURE", "title": "Japanese alps forest (51831653906).jpg", "author": "Raita Futo", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Japanese_alps_forest_(51831653906).jpg"},
+        {"cover": "写真 / PHOTOGRAPHY", "title": "Fuji Through the Pines - Mount Fuji from Fuji Five Lakes", "author": "Ed Stuurman", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Fuji_Through_the_Pines_-_Mount_Fuji_from_Fuji_Five_Lakes_-_Ed_Stuurman.jpg"},
+        {"cover": "車 / CAR", "title": "2018-11-17 SUZUKI JIMNY (30983263487).jpg", "author": "MIKI Yoshihito", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:2018-11-17_SUZUKI_JIMNY_(30983263487).jpg"},
+        {"cover": "音楽 / MUSIC", "title": "A&M Records 12\" LP (Side 1).jpg", "author": "DiscoA340", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:A%26M_Records_12%22_LP_(Side_1).jpg"},
+        {"cover": "アウトドア / OUTDOOR", "title": "Mt.Kinposan (Kinpohsan) 20130707-P7070039", "author": "Ken H / @chippyho", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Mt.Kinposan_(Kinpohsan)_20130707-P7070039_(9256223644).jpg"},
+        {"cover": "ライフ / LIFE", "title": "Afternoon Coffee.jpg", "author": "tritra tralala", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Afternoon_Coffee.jpg"},
+        {"cover": "珈琲 / COFFEE", "title": "Ahoy! (7832576116).jpg", "author": "Christopher Michel", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Ahoy!_(7832576116).jpg"},
+        {"cover": "山歩き / HIKING", "title": "Autumn in Japan alps (52460317999).jpg", "author": "Raita Futo", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Autumn_in_Japan_alps_(52460317999).jpg"},
+        {"cover": "夜景 / NIGHT VIEW", "title": "Fujiyoshida - Fujiyoshida6758.jpg", "author": "lumoplank", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:Fujiyoshida_-_Fujiyoshida6758.jpg"},
+        {"cover": "街歩き / CITY WALK", "title": "Around Shinjuku.jpg", "author": "Syced", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:Around_Shinjuku.jpg"},
+        {"cover": "おにぎり / ONIGIRI", "title": "四国おにぎりセット (29292433797).jpg", "author": "Hajime NAKANO", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%9B%BD%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A%E3%82%BB%E3%83%83%E3%83%88_(29292433797).jpg"},
+        {"cover": "スイーツ / SWEETS", "title": "Japanese Christmas Cake 2011.jpg", "author": "nubobo", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Japanese_Christmas_Cake_2011.jpg"},
+        {"cover": "グルメ / GOURMET", "title": "Fast foods of Lawson convenience store.jpg", "author": "Corpse Reviver", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Fast_foods_of_Lawson_convenience_store.jpg"},
+        {"cover": "ドライブ / DRIVE", "title": "Daihatsu Thor front.jpg", "author": "Ominae", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Daihatsu_Thor_front.jpg"},
+        {"cover": "散歩 / WALK", "title": "Around Shinjuku 2.jpg", "author": "Syced", "license": "CC0 1.0", "url": "https://commons.wikimedia.org/wiki/File:Around_Shinjuku_2.jpg"},
+        {"cover": "森林浴 / FOREST", "title": "Hiking in Aokigahara Sea of Trees (50295849761).jpg", "author": "Big Ben in Japan", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Hiking_in_Aokigahara_Sea_of_Trees_(50295849761).jpg"}
+      ]
+    }
+  ]
+}
